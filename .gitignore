@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Build output
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# ⚠️ Credenciales sensibles — NUNCA subir al repo
+*.json
+!frontend/package.json
+!backend/package.json
+!frontend/package-lock.json
+!backend/package-lock.json
+package-lock.json
+
+# Firebase / Google service accounts
+*firebase-adminsdk*.json
+serviceAccountKey.json
+confiaworks-*.json
+
+# Base de datos local
+backend/database/
+backend/*.db
+backend/database.sqlite
+*.db
+*.sqlite
+
+# Archivos de subidas de usuarios
+backend/uploads/
+
+# Tesseract trained data (pesados)
+backend/*.traineddata
+
+# Logs
+logs/
+*.log
+
+# Android build artifacts
+android/build/
+android/output/
+android/app/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
